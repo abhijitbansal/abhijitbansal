@@ -32,6 +32,8 @@ const DISCLOSED_REPOS = [
   'claude-skills', 'cartoon', 'memekit', 'sift',
   'foundry', 'design-system', 'cubby-site', 'paperix-site',
   'floorprint-site',
+  // 2026-12-09, owner's call: five private repos, charted by name.
+  'smokejumper', 'pandorras_box', 'steadyhand', 'ghostlap', 'pdm-loop',
 ];
 const EXCLUDED_LANGUAGES = new Set(['HTML', 'CSS']);
 
