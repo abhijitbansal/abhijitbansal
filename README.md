@@ -34,6 +34,7 @@ Products first — public apps and open-source tools. Private repos show curated
 | **[Cubby](https://gotcubby.com)** | Inventory for garage & basement storage. NFC + QR on bins, on-device Vision names items, 3D rack view. Zero backend, zero third-party deps. | `Swift 6` · `SwiftUI` · `SwiftData` · `Vision` |
 | **[Paperix](https://abhijitbansal.github.io/paperix-site/)** | Document scanner that makes searchable PDFs with on-device OCR. No cloud, no accounts, no subscription. | `Swift` · `SwiftUI` · `Vision OCR` |
 | **[Floorprint](https://abhijitbansal.github.io/floorprint-site/)** | Scan rooms with LiDAR & RoomPlan into editable 2D floor plans. Export PDF / DXF / USDZ / GLB / STEP. | `iOS + macOS` · `RoomPlan` · `SceneKit` |
+| **[Purix](https://abhijitbansal.github.io/purix/)** | Browser extension that strips tracking parameters from links, on-device, with no network calls. Chrome, Firefox and Safari. | `TypeScript` · `WebExtension` |
 | **Folix** · _private_ | Privacy-first wealth dashboard — local Plaid pulls, on-device storage, AI-augmented insights. | `macOS` · `Swift` · `GRDB` · `Plaid` |
 
 **AI & agent tooling · open source**
@@ -42,6 +43,9 @@ Products first — public apps and open-source tools. Private repos show curated
 | :-- | :-- | :-- |
 | **[cartoon](https://github.com/abhijitbansal/cartoon)** · [site ↗](https://abhijitbansal.github.io/cartoon/) | Token-optimized CLI output for AI agents — read 12 lines instead of 800, raw logs archived. ~70% fewer tokens. | `Rust` |
 | **[claude-skills](https://github.com/abhijitbansal/claude-skills)** · [site ↗](https://abhijitbansal.github.io/claude-skills/) | Skills, plugins & agent tooling for Claude Code: iOS build loops, PM automation, prompt refinement. | `Python` · `Shell` |
+| **[portable-artifacts](https://github.com/abhijitbansal/portable-artifacts)** · [site ↗](https://abhijitbansal.github.io/portable-artifacts/) | Films, explainers, diagrams, dashboards and 3D scenes from a small JSON spec, rendered on your own machine. | `Node` |
+| **[smokejumper](https://github.com/abhijitbansal/smokejumper)** · [site ↗](https://abhijitbansal.github.io/smokejumper/) | QA for web apps: reads the diff, runs code checks first, opens a real browser only for what changed. | `TypeScript` · `Playwright` |
+| **[steadyhand](https://github.com/abhijitbansal/steadyhand)** · [site ↗](https://abhijitbansal.github.io/steadyhand/) | A local-first job search you run with Claude Code. Finds, scores and tailors; never sends for you. | `Python` · `TypeScript` |
 | **[sift](https://github.com/abhijitbansal/sift)** · [digest ↗](https://abhijitbansal.github.io/sift/) | Weekly AI-news pipeline: RSS in, one Claude call, HTML digest + Pages archive out. | `Python` · `Claude API` |
 | **memekit** · _private_ | Deterministic ASCII meme reactions for CLIs, bots & agents. 45 formats, zero deps — library, CLI & MCP server. | `TypeScript` · `MCP` |
 | **design-system** · _private_ | Cross-product design tokens → CSS custom properties, SwiftUI tokens & Tailwind presets for the whole fleet. | `JSON tokens` · `CSS` · `Swift` |
